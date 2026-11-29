@@ -58,10 +58,10 @@
           <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-amber-400/20 border border-amber-300/40 text-amber-200 text-[10px] font-extrabold uppercase tracking-wider">
             🌸 Tiết Hội Giảng Toán 11 · Lớp 11A4
           </div>
-          <h1 class="text-lg font-black leading-snug mt-1.5 tracking-tight">FESTIVAL HOA ĐÀ LẠT XI</h1>
+          <h1 id="heroTitle" class="text-lg font-black leading-snug mt-1.5 tracking-tight select-none">FESTIVAL HOA ĐÀ LẠT XI</h1>
           <p class="text-xs text-emerald-100 mt-0.5">Ứng dụng 4 Phép Biến Hình · THPT Phan Chu Trinh</p>
         </div>
-        <button id="btnOpenBtc" type="button" class="shrink-0 w-9 h-9 rounded-xl bg-white/15 hover:bg-white/25 border border-white/20 flex items-center justify-center text-sm" title="Cấu hình link &amp; QR gửi Giám khảo">
+        <button id="btnOpenBtc" type="button" class="hidden shrink-0 w-9 h-9 rounded-xl bg-white/15 hover:bg-white/25 border border-white/20 items-center justify-center text-sm" title="Cấu hình link &amp; QR gửi Giám khảo">
           ⚙️
         </button>
       </div>
@@ -425,16 +425,17 @@
       { key: "c6", num: 7, name: "Biểu diễn 3D & hướng dẫn in ảnh trải nghiệm", desc: "Vận hành mượt mô phỏng 3D và hỗ trợ khách chụp, nhận ảnh in kỷ niệm.", max: 15 }
     ];
 
-    // Thầy có thể dán trực tiếp 4 link game vào mảng dưới đây (hoặc nhập trong nút ⚙️ ở góc trên)
+    // 4 link game trực tiếp của 4 tổ (bấm vào thẻ là mở chơi ngay)
+    const DEFAULT_HOME_URL = "https://codethaytruong.github.io/festival-11a4-giamkhao";
     const DIRECT_GAME_LINKS = [
-      "", // Link Game Tổ 1 (Phép Tịnh Tiến)
-      "", // Link Game Tổ 2 (Phép Đối Xứng Trục)
-      "", // Link Game Tổ 3 (Phép Quay)
-      ""  // Link Game Tổ 4 (Phép Đối Xứng Tâm)
+      "https://codethaytruong.github.io/festival-11a4-to1", // Tổ 1 (Phép Tịnh Tiến)
+      "https://codethaytruong.github.io/festival-11a4-to2", // Tổ 2 (Phép Đối Xứng Trục)
+      "https://codethaytruong.github.io/festival-11a4-to3", // Tổ 3 (Phép Quay)
+      "https://codethaytruong.github.io/festival-11a4-to4"  // Tổ 4 (Phép Đối Xứng Tâm)
     ];
 
     const CFG_KEY = "hub_gk_festival_dalat_xi_v2";
-    let cfg = { homeUrl: "", apiUrl: "", festUrl: "", gameUrls: ["", "", "", ""] };
+    let cfg = { homeUrl: DEFAULT_HOME_URL, apiUrl: "", festUrl: "", gameUrls: ["", "", "", ""] };
     try {
       const saved = localStorage.getItem(CFG_KEY);
       if (saved) {
@@ -530,8 +531,8 @@
           <div class="rounded-2xl bg-white border-2 ${g.accent} p-4 shadow-sm space-y-2.5">
             <div class="flex items-center justify-between gap-2">
               <span class="px-2.5 py-0.5 rounded-full border text-[11px] font-extrabold ${g.badge}">${g.name} · ${g.transform}</span>
-              <span class="text-[10px] font-extrabold px-2 py-0.5 rounded-full ${hasUrl ? "bg-emerald-50 text-emerald-700" : "bg-slate-100 text-slate-500"}">
-                ${hasUrl ? "🟢 Sẵn sàng chơi" : "⚙️ Chưa gắn link"}
+              <span class="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700">
+                🟢 Sẵn sàng chơi
               </span>
             </div>
             <div>
@@ -713,7 +714,7 @@
           msgEl.textContent = "⚠️ Chưa gửi được trực tuyến. Mời thầy/cô sao chép mã phiếu ẩn danh gửi Ban Tổ Chức.";
         }
       } else {
-        msgEl.textContent = "✅ Đã tạo mã phiếu ẩn danh! (Khi thầy cài Link Apps Script trong nút ⚙️, phiếu sẽ tự bắn thẳng lên TV).";
+        msgEl.textContent = "✅ Đã ghi nhận phiếu chấm ẩn danh! Mời thầy/cô sao chép mã phiếu dưới đây gửi Ban Tổ Chức nếu cần.";
         showToast("Đã tạo mã phiếu chấm!");
       }
     });
@@ -727,15 +728,13 @@
 
     // ==================== BTC CONFIG & SHARE QR ====================
     function buildShareUrl() {
-      let base = (cfg.homeUrl || "").trim();
-      if (!base && window.location.protocol.startsWith("http")) base = window.location.href.split("?")[0];
-      if (!base) base = "https://ten-cua-thay.github.io/Trang_Chu_Giam_Khao.html";
+      let base = (cfg.homeUrl || "").trim() || DEFAULT_HOME_URL;
       const params = new URLSearchParams();
       if (cfg.apiUrl) params.set("api", cfg.apiUrl);
       if (cfg.festUrl) params.set("fest", cfg.festUrl);
       ["g1", "g2", "g3", "g4"].forEach((k, idx) => {
         const u = getGameLink(idx);
-        if (u) params.set(k, u);
+        if (u && u !== DIRECT_GAME_LINKS[idx]) params.set(k, u);
       });
       const q = params.toString();
       return q ? `${base}?${q}` : base;
@@ -885,6 +884,25 @@
     document.getElementById("btnClearChat").addEventListener("click", () => {
       initChatWelcome();
       showToast("Đã làm mới cuộc trò chuyện AI.");
+    });
+
+    // Chỉ hiện nút cấu hình khi có ?admin=1 hoặc bấm 5 lần liên tiếp vào tiêu đề
+    if (qs.get("admin") === "1") {
+      const b = document.getElementById("btnOpenBtc");
+      b.classList.remove("hidden");
+      b.classList.add("flex");
+    }
+    let tapCount = 0;
+    let tapTimer = null;
+    document.getElementById("heroTitle").addEventListener("click", () => {
+      tapCount++;
+      clearTimeout(tapTimer);
+      if (tapCount >= 5) {
+        tapCount = 0;
+        document.getElementById("btnOpenBtc").click();
+      } else {
+        tapTimer = setTimeout(() => { tapCount = 0; }, 1200);
+      }
     });
 
     // Init
