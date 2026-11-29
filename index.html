@@ -427,6 +427,7 @@
 
     // 4 link game trực tiếp của 4 tổ (bấm vào thẻ là mở chơi ngay)
     const DEFAULT_HOME_URL = "https://codethaytruong.github.io/festival-11a4-giamkhao";
+    const DEFAULT_API_URL = "https://script.google.com/macros/s/AKfycbxVPvzhwx9uucMeKMOivitU2dNYIUOp59udhhpCaTViGqdQd99v5ihhBLLVIsE5AE97bQ/exec";
     const DIRECT_GAME_LINKS = [
       "https://codethaytruong.github.io/festival-11a4-to1", // Tổ 1 (Phép Tịnh Tiến)
       "https://codethaytruong.github.io/festival-11a4-to2", // Tổ 2 (Phép Đối Xứng Trục)
@@ -435,7 +436,7 @@
     ];
 
     const CFG_KEY = "hub_gk_festival_dalat_xi_v2";
-    let cfg = { homeUrl: DEFAULT_HOME_URL, apiUrl: "", festUrl: "", gameUrls: ["", "", "", ""] };
+    let cfg = { homeUrl: DEFAULT_HOME_URL, apiUrl: DEFAULT_API_URL, festUrl: "", gameUrls: ["", "", "", ""] };
     try {
       const saved = localStorage.getItem(CFG_KEY);
       if (saved) {
@@ -447,6 +448,7 @@
     // Read query params if shared via QR/link (?api=...&fest=...&g1=...&g2=...&g3=...&g4=...)
     const qs = new URLSearchParams(window.location.search);
     if (qs.get("api")) cfg.apiUrl = decodeURIComponent(qs.get("api"));
+    if (!(cfg.apiUrl || "").trim()) cfg.apiUrl = DEFAULT_API_URL;
     if (qs.get("fest")) cfg.festUrl = decodeURIComponent(qs.get("fest"));
     ["g1", "g2", "g3", "g4"].forEach((k, idx) => {
       if (qs.get(k)) cfg.gameUrls[idx] = decodeURIComponent(qs.get(k));
@@ -730,7 +732,7 @@
     function buildShareUrl() {
       let base = (cfg.homeUrl || "").trim() || DEFAULT_HOME_URL;
       const params = new URLSearchParams();
-      if (cfg.apiUrl) params.set("api", cfg.apiUrl);
+      if (cfg.apiUrl && cfg.apiUrl !== DEFAULT_API_URL) params.set("api", cfg.apiUrl);
       if (cfg.festUrl) params.set("fest", cfg.festUrl);
       ["g1", "g2", "g3", "g4"].forEach((k, idx) => {
         const u = getGameLink(idx);
