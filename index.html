@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>Trang Chủ Tiết Hội Giảng — Festival Hoa Đà Lạt XI (Lớp 11A4)</title>
+  <title>Trang Chu Ban Giam Khao - Festival Hoa Da Lat XI (Lop 11A4)</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -59,7 +59,7 @@
             🌸 Tiết Hội Giảng Toán 11 · Lớp 11A4
           </div>
           <h1 id="heroTitle" class="text-lg font-black leading-snug mt-1.5 tracking-tight select-none">FESTIVAL HOA ĐÀ LẠT XI</h1>
-          <p class="text-xs text-emerald-100 mt-0.5">Ứng dụng 4 Phép Biến Hình · THPT Phan Chu Trinh</p>
+          <p class="text-xs text-emerald-100 mt-0.5">Ứng dụng 4 Phép Biến Hình · Bản giao hòa của sắc hoa và âm nhạc</p>
         </div>
         <button id="btnOpenBtc" type="button" class="hidden shrink-0 w-9 h-9 rounded-xl bg-white/15 hover:bg-white/25 border border-white/20 items-center justify-center text-sm" title="Cấu hình link &amp; QR gửi Giám khảo">
           ⚙️
@@ -80,7 +80,7 @@
       <div class="space-y-3">
         <!-- Mục 1 -->
         <button type="button" data-go="festival" class="w-full text-left rounded-2xl bg-gradient-to-r from-emerald-800 to-teal-700 text-white p-4 shadow-md active:scale-[0.99] transition flex items-center gap-3.5">
-          <div class="w-13 h-13 w-12 h-12 rounded-2xl bg-white/15 border border-white/25 flex items-center justify-center text-2xl shrink-0">🌸</div>
+          <div class="w-12 h-12 rounded-2xl bg-white/15 border border-white/25 flex items-center justify-center text-2xl shrink-0">🌸</div>
           <div class="flex-1 min-w-0">
             <div class="text-[10px] font-extrabold uppercase tracking-wider text-amber-300">Mục 1 · Tra cứu nhanh</div>
             <div class="text-base font-black leading-tight mt-0.5">Thông Tin Về Festival Hoa</div>
@@ -374,40 +374,48 @@
 
   <script>
     const FESTIVAL_PROGRAMS = [
-      { num: 1, name: "Lễ Khai mạc Festival Hoa Đà Lạt lần thứ XI", time: "20/12/2026 (Chủ nhật) · Trực tiếp VTV", place: "Quảng trường Lâm Viên (pháo hoa tầm thấp)", group: null },
-      { num: 2, name: "Không gian Hoa quanh hồ Xuân Hương & các tuyến phố", time: "19/12/2026 – 03/01/2027", place: "Quanh hồ Xuân Hương & công viên trung tâm", group: null },
-      { num: 3, name: "Hội thảo quốc tế “Đà Lạt phát triển du lịch xanh & công nghiệp văn hóa”", time: "21/12/2026", place: "TP. Đà Lạt", group: null },
-      { num: 4, name: "Lễ hội Văn hóa Thổ cẩm Việt Nam lần thứ III", time: "22 – 23/12/2026", place: "Quảng trường Lâm Viên", group: "Tổ 3 · Phép Quay" },
-      { num: 5, name: "Trưng bày, triển lãm & xúc tiến thương mại sản phẩm OCOP, nông sản", time: "20/12/2026 – 03/01/2027", place: "Công viên Xuân Hương", group: null },
-      { num: 6, name: "Phố Trà, Cà phê, Rượu vang & Phiên chợ Rau - Hoa Đà Lạt", time: "24/12/2026 – 03/01/2027", place: "Đài Phun nước QTLV & đường Hồ Tùng Mậu", group: "Tổ 4 · Phép Đối Xứng Tâm" },
-      { num: 7, name: "Lễ hội nhạc Jazz Việt Nam năm 2026", time: "25 – 27/12/2026", place: "Trên mặt hồ Xuân Hương", group: "Tổ 2 · Phép Đối Xứng Trục" },
-      { num: 8, name: "Chương trình giao lưu văn hóa nghệ thuật Quốc tế (Âm nhạc UNESCO)", time: "28 – 29/12/2026", place: "Quảng trường Lâm Viên", group: null },
-      { num: 9, name: "Trình diễn thời trang tơ lụa & thổ cẩm “Bản giao hòa sắc màu”", time: "29/12/2026", place: "TP. Đà Lạt", group: null },
-      { num: 10, name: "Carnival Ban nhạc & nhóm nhảy hiện đại đường phố", time: "31/12/2026", place: "Quanh hồ Xuân Hương", group: "Tổ 1 · Phép Tịnh Tiến" },
-      { num: 11, name: "Chương trình nghệ thuật Bế mạc & Chào năm mới 2027", time: "31/12/2026", place: "Quảng trường Lâm Viên", group: null }
+      { num: 1, name: "Carnival ban nhạc và nhóm nhảy hiện đại", time: "12/12/2026 (Cập nhật Sở VHTTDL)", place: "Xung quanh hồ Xuân Hương", group: "Tổ 1 · Phép Tịnh Tiến" },
+      { num: 2, name: "Triển lãm hoa tươi nghệ thuật QT & Lan Hồ Điệp Lâm Đồng", time: "17–19/12 & 17–31/12/2026", place: "Trường Cao đẳng Đà Lạt", group: null },
+      { num: 3, name: "Không gian hoa & Triển lãm hoa, cây cảnh quốc tế", time: "18/12/2026 – 03/01/2027", place: "Hồ Xuân Hương, trung tâm & Vườn hoa Đà Lạt", group: null },
+      { num: 4, name: "Giải Dalat Palace Floral Golf & Trình diễn áo dài Hương sắc phố hoa", time: "19/12/2026", place: "Dalat Palace Golf Club & Trước Rạp 3/4, khu Hòa Bình", group: null },
+      { num: 5, name: "Lễ Khai mạc Festival Hoa Đà Lạt lần thứ XI – năm 2026", time: "20/12/2026 (Chủ nhật) · Trực tiếp VTV", place: "Quảng trường Lâm Viên (pháo hoa tầm thấp)", group: null },
+      { num: 6, name: "Hội thảo KH, CN & Đổi mới sáng tạo chuỗi giá trị Hoa Đà Lạt", time: "Dự kiến 22/12/2026", place: "Dự kiến Khách sạn Sài Gòn – Đà Lạt", group: null },
+      { num: 7, name: "Liên hoan trang phục miền Trung – Tây Nguyên & Lễ hội Thổ cẩm VN", time: "22 – 23/12/2026", place: "Công viên Yersin Đà Lạt (cập nhật mới)", group: "Tổ 3 · Phép Quay" },
+      { num: 8, name: "Phố Trà – Cà phê – Rượu vang, OCOP & Phiên chợ Rau – Hoa", time: "24/12/2026 – 03/01/2027", place: "Đài phun nước QTLV & Đường Hồ Tùng Mậu, P. Xuân Hương", group: "Tổ 4 · Phép Đối Xứng Tâm" },
+      { num: 9, name: "Lễ hội nhạc Jazz Việt Nam 2026 & Lễ hội Khinh khí cầu", time: "25 – 27/12/2026", place: "Trên mặt hồ Xuân Hương & Dự kiến đồi Cù", group: "Tổ 2 · Phép Đối Xứng Trục" },
+      { num: 10, name: "Chung kết Tiếng hát Truyền hình Lâm Đồng lần thứ I", time: "29/12/2026 (20h10)", place: "Dự kiến Công viên Yersin Đà Lạt", group: null },
+      { num: 11, name: "Bế mạc Festival Hoa – Chương trình nghệ thuật chào năm mới 2027", time: "31/12/2026", place: "Quảng trường Lâm Viên", group: null }
     ];
 
     const GROUPS = [
       {
-        id: 0, name: "Tổ 1", transform: "Phép Tịnh Tiến (Tv)", event: "Carnival Ban nhạc & Nhóm nhảy đường phố",
-        gameTitle: "Bước nhảy đường phố (3D · 15 giây)",
-        rule: "Điều khiển vũ công nhảy tịnh tiến theo đúng vectơ dịch chuyển trên nền nhạc Carnival quanh hồ Xuân Hương.",
+        id: 0, name: "Tổ 1", transform: "Phép Tịnh Tiến (Tv)",
+        event: "Carnival Ban nhạc & Nhóm nhảy hiện đại",
+        date: "12/12/2026 (Cập nhật Sở VHTTDL)", place: "Xung quanh hồ Xuân Hương",
+        gameTitle: "Bước Nhảy Đường Phố (3D · 15 giây)",
+        rule: "Điều khiển nhân vật nhảy tịnh tiến theo đúng hướng và độ dài vectơ mẫu v trên nền nhạc Carnival sôi động quanh hồ Xuân Hương.",
         badge: "bg-rose-50 text-rose-800 border-rose-200", accent: "border-rose-300", btnBg: "bg-rose-700"
       },
       {
-        id: 1, name: "Tổ 2", transform: "Phép Đối Xứng Trục (Đd)", event: "Lễ hội nhạc Jazz Việt Nam 2026",
-        gameTitle: "Sân khấu Đối Xứng Trục (3D · 10 giây)",
-        rule: "2 người chơi (Bạn Nữ đánh đàn Guitar & Bạn Nam vũ công) phối hợp giữ vị trí đối xứng qua trục trên mặt hồ Xuân Hương theo điệu Waltz.",
+        id: 1, name: "Tổ 2", transform: "Phép Đối Xứng Trục (Đd)",
+        event: "Lễ hội Nhạc Jazz Việt Nam 2026",
+        date: "25 – 27/12/2026", place: "Trên mặt hồ Xuân Hương",
+        gameTitle: "Sân Khấu Đối Xứng Trục (3D · 10 giây)",
+        rule: "2 người chơi (Bạn Nữ đánh đàn Guitar & Bạn Nam vũ công) phối hợp giữ vị trí đối xứng hoàn hảo qua trục sân khấu trên mặt hồ theo điệu Waltz Đà Lạt.",
         badge: "bg-sky-50 text-sky-800 border-sky-200", accent: "border-sky-300", btnBg: "bg-sky-700"
       },
       {
-        id: 2, name: "Tổ 3", transform: "Phép Quay Q(O, φ)", event: "Lễ hội Văn hóa Thổ cẩm Việt Nam lần III",
+        id: 2, name: "Tổ 3", transform: "Phép Quay Q(O, φ)",
+        event: "Liên hoan Trang phục & Lễ hội Văn hóa Thổ cẩm VN",
+        date: "22 – 23/12/2026", place: "Công viên Yersin Đà Lạt (cập nhật mới)",
         gameTitle: "Chàng Đam Săn Tìm Nữ Thần Mặt Trời (3D · 15 giây)",
-        rule: "Xoay vòng tròn 12 mốc góc 30° băng qua Rừng Sáp Đen, tránh Hổ Dữ & Sói Rừng bằng góc quay chính xác.",
+        rule: "Xoay vòng tròn lượng giác 12 mốc góc 30° băng qua Rừng Sáp Đen, tránh Hổ Dữ & Sói Rừng bằng góc quay chính xác.",
         badge: "bg-amber-50 text-amber-800 border-amber-200", accent: "border-amber-300", btnBg: "bg-amber-600"
       },
       {
-        id: 3, name: "Tổ 4", transform: "Phép Đối Xứng Tâm (ĐI)", event: "Phố Trà, Cà phê, Rượu vang & Chợ Rau - Hoa",
+        id: 3, name: "Tổ 4", transform: "Phép Đối Xứng Tâm (ĐI)",
+        event: "Phố Trà – Cà phê – Rượu vang, OCOP & Phiên chợ Rau – Hoa",
+        date: "24/12/2026 – 03/01/2027", place: "Đài phun nước QTLV & Đường Hồ Tùng Mậu",
         gameTitle: "8 Đặc Sản Đà Lạt Đối Xứng Tâm I (2D · 20 giây)",
         rule: "Ghép nhanh 8 cặp đặc sản Đà Lạt (Trà, Cà phê, Rượu vang, Rau - Hoa...) qua tâm đối xứng I (xoay ngược 180°).",
         badge: "bg-emerald-50 text-emerald-800 border-emerald-200", accent: "border-emerald-300", btnBg: "bg-emerald-700"
@@ -416,13 +424,13 @@
 
     // Exact 7 judge-scored criteria (90 pts total; Item 8 Charity Sales 10 pts is managed on host TV)
     const CRITERIA = [
-      { key: "c0", num: 1, name: "Thuyết trình Sự kiện lễ hội, kiến thức liên quan & kết nối trò chơi", desc: "Giới thiệu rõ sự kiện Festival của tổ, kiến thức phép biến hình và sự kết nối với trò chơi.", max: 15 },
-      { key: "c4", num: 2, name: "Gameshow", desc: "Áp dụng đúng phép biến hình, sáng tạo, mẫu đẹp, trang phục trò chơi phù hợp; mời khách chơi sôi nổi.", max: 15 },
+      { key: "c0", num: 1, name: "Thuyết trình Sự kiện lễ hội, kiến thức liên quan & kết nối trò chơi", desc: "Giới thiệu rõ sự kiện Festival Hoa Đà Lạt của tổ, kiến thức phép biến hình liên quan và sự kết nối mạch lạc với trò chơi.", max: 15 },
+      { key: "c4", num: 2, name: "Gameshow", desc: "Áp dụng đúng phép biến hình, sáng tạo, mẫu đẹp, trang phục trò chơi phù hợp; mời giám khảo & học sinh tham gia sôi nổi.", max: 15 },
       { key: "c3", num: 3, name: "Trang phục, mũ & trang trí gian hàng", desc: "Đồng bộ chủ đề sự kiện của tổ, gọn gàng, sáng tạo, nổi bật.", max: 10 },
       { key: "c5", num: 4, name: "Thuyết trình tại quầy của tổ", desc: "Tự tin, giải thích chuẩn Toán & sự kiện Festival, phản biện tốt.", max: 15 },
       { key: "c1", num: 5, name: "Tranh Triển lãm", desc: "Đúng chủ đề của tổ, thẩm mỹ, sử dụng đúng phép biến hình, giải thích được những phép nào có trong tranh.", max: 10 },
       { key: "c2", num: 6, name: "Mẫu bìa cho giám khảo vẽ truyền thống", desc: "Khuôn/mẫu bìa chắc chắn, thẩm mỹ, giám khảo vẽ trải nghiệm dễ dàng.", max: 10 },
-      { key: "c6", num: 7, name: "Biểu diễn 3D & hướng dẫn in ảnh trải nghiệm", desc: "Vận hành mượt mô phỏng 3D và hỗ trợ khách chụp, nhận ảnh in kỷ niệm.", max: 15 }
+      { key: "c6", num: 7, name: "Biểu diễn 3D & hướng dẫn in ảnh trải nghiệm", desc: "Vận hành mượt mô phỏng 3D và hỗ trợ khách chụp, nhận ảnh in.", max: 15 }
     ];
 
     // 4 link game trực tiếp của 4 tổ (bấm vào thẻ là mở chơi ngay)
@@ -540,6 +548,11 @@
             <div>
               <div class="text-sm font-black text-slate-900">🎯 ${g.gameTitle}</div>
               <div class="text-[11px] font-bold text-emerald-800 mt-0.5">Sự kiện: ${g.event}</div>
+              <div class="flex flex-wrap gap-1.5 mt-1 text-[10px] font-semibold text-slate-500">
+                <span>📅 ${g.date}</span>
+                <span>·</span>
+                <span>📍 ${g.place}</span>
+              </div>
             </div>
             <p class="text-xs text-slate-600 leading-relaxed">${g.rule}</p>
             ${hasUrl
@@ -815,13 +828,13 @@
         return "🌸 <strong>Chủ đề 2026:</strong> “Đà Lạt - Bản giao hòa của sắc hoa và âm nhạc” (gắn với danh hiệu Đô thị sáng tạo về Âm nhạc của UNESCO &amp; thương hiệu “Đà Lạt - Kết tinh kỳ diệu từ đất lành”).<br/>📊 <strong>Quy mô:</strong> 11 chương trình chính &amp; 25 chương trình hưởng ứng. Chỉ tiêu du lịch Lâm Đồng 2026: <strong>25,08 triệu lượt khách</strong> (23,5 triệu nội địa, 1,58 triệu quốc tế), doanh thu <strong>71.500 tỷ đồng</strong>.";
       }
       if (q.includes("to 1") || q.includes("tinh tien") || q.includes("carnival") || q.includes("buoc nhay")) {
-        return "💃 <strong>Tổ 1 — Phép Tịnh Tiến (Tv):</strong><br/>• Sự kiện: <strong>Carnival Ban nhạc &amp; nhóm nhảy hiện đại</strong> (31/12/2026, quanh hồ Xuân Hương).<br/>• Gameshow 3D: <strong>“Bước nhảy đường phố”</strong> (15 giây nền nhạc Carnival), vận dụng vectơ tịnh tiến để di chuyển nhân vật chuẩn xác.";
+        return "💃 <strong>Tổ 1 — Phép Tịnh Tiến (Tv):</strong><br/>• Sự kiện: <strong>Carnival ban nhạc &amp; nhóm nhảy hiện đại</strong> (<strong>12/12/2026</strong> — cập nhật mới từ Sở VHTTDL, quanh hồ Xuân Hương).<br/>• Gameshow 3D: <strong>“Bước nhảy đường phố”</strong> (15 giây nền nhạc Carnival), vận dụng vectơ tịnh tiến để di chuyển nhân vật chuẩn xác.";
       }
       if (q.includes("to 2") || q.includes("doi xung truc") || q.includes("jazz") || q.includes("waltz") || q.includes("guitar")) {
         return "🎷 <strong>Tổ 2 — Phép Đối Xứng Trục (Đd):</strong><br/>• Sự kiện: <strong>Lễ hội nhạc Jazz Việt Nam 2026</strong> (25–27/12/2026, trên mặt hồ Xuân Hương).<br/>• Gameshow 3D: <strong>Sân khấu Đối Xứng Trục</strong> (10 giây nhạc Waltz Đà Lạt, 2 người chơi Bạn Nữ đánh đàn Guitar &amp; Bạn Nam vũ công đối xứng qua trục).";
       }
       if (q.includes("to 3") || q.includes("phep quay") || q.includes("tho cam") || q.includes("dam san")) {
-        return "☀️ <strong>Tổ 3 — Phép Quay Q(O, φ):</strong><br/>• Sự kiện: <strong>Lễ hội Văn hóa Thổ cẩm Việt Nam lần thứ III</strong> (22–23/12/2026, Quảng trường Lâm Viên).<br/>• Gameshow 3D: <strong>Chàng Đam Săn Tìm Nữ Thần Mặt Trời</strong> (15 giây nhạc sử thi, vòng tròn 12 mốc 30°, vượt Rừng Sáp Đen, tránh Hổ Dữ &amp; Sói Rừng).";
+        return "☀️ <strong>Tổ 3 — Phép Quay Q(O, φ):</strong><br/>• Sự kiện: <strong>Liên hoan trang phục miền Trung – Tây Nguyên &amp; Lễ hội Văn hóa Thổ cẩm VN</strong> (22–23/12/2026, <strong>Công viên Yersin Đà Lạt</strong>).<br/>• Gameshow 3D: <strong>Chàng Đam Săn Tìm Nữ Thần Mặt Trời</strong> (15 giây nhạc sử thi, vòng tròn 12 mốc 30°, vượt Rừng Sáp Đen, tránh Hổ Dữ &amp; Sói Rừng).";
       }
       if (q.includes("to 4") || q.includes("doi xung tam") || q.includes("tra") || q.includes("ca phe") || q.includes("ruou vang") || q.includes("rau") || q.includes("ocop")) {
         return "🍵 <strong>Tổ 4 — Phép Đối Xứng Tâm (ĐI):</strong><br/>• Sự kiện: <strong>Phố Trà, Cà phê, Rượu vang, OCOP &amp; Phiên chợ Rau - Hoa</strong> (24/12/2026 – 03/01/2027, Đài Phun nước QTLV &amp; đường Hồ Tùng Mậu).<br/>• Gameshow 2D: <strong>8 Đặc sản Đà Lạt Đối Xứng Tâm I</strong> (20 giây, ghép cặp xoay ngược 180°).";
@@ -832,8 +845,14 @@
       if (q.includes("kpi") || q.includes("95%") || q.includes("chia diem") || q.includes("tu thien") || q.includes("ban tranh")) {
         return "📊 <strong>Hệ thống KPI 100 điểm (8 tiêu chí):</strong><br/>• Ban Giám Khảo chấm 7 mục chuyên môn (90đ, ẩn danh trên TV; tên thật lưu riêng trong Google Sheet).<br/>• Mục 8: Doanh số bán tranh từ thiện (10đ: Nhất 10đ · Nhì 8đ · Ba 7đ · Tư 6đ).<br/>• <strong>Quỹ điểm Tổ trưởng chia cho thành viên:</strong> Hạng 1 = Sĩ số × 10 × 95%; Hạng 2 = × 9 × 95%; Hạng 3 = × 8,5 × 95%; Hạng 4 = × 8 × 95%.";
       }
+      if (q.includes("steam") || q.includes("y nghia") || q.includes("5 thanh to")) {
+        return "🌺 <strong>Ý nghĩa mô hình STEAM lớp 11A4:</strong><br/>• <strong>S (Khoa học):</strong> Khí hậu cao nguyên &amp; hệ sinh thái hoa Đà Lạt.<br/>• <strong>T (Công nghệ):</strong> Gameshow 3D/2D, Chatbot AI &amp; bảng KPI QR đồng bộ.<br/>• <strong>E (Kỹ thuật):</strong> Thiết kế khuôn bìa vẽ truyền thống &amp; gian hàng triển lãm.<br/>• <strong>A (Nghệ thuật):</strong> Sáng tác tranh phép biến hình, trang phục &amp; âm nhạc.<br/>• <strong>M (Toán học):</strong> 4 Phép biến hình (Tịnh tiến, Đối xứng trục, Phép quay, Đối xứng tâm).";
+      }
+      if (q.includes("xe hoa") || q.includes("hoa hong") || q.includes("10/12") || q.includes("lan ho diep") || q.includes("khinh khi cau") || q.includes("cao dang")) {
+        return "🌷 <strong>Các điểm nhấn lịch Sở VHTTDL Lâm Đồng:</strong><br/>• <strong>Từ 10/12/2026:</strong> Tour “Đà Lạt muôn màu sắc hoa”.<br/>• <strong>12/12/2026:</strong> Carnival (Tổ 1), Diễu hành 05 xe hoa Dalat Hasfarm &amp; Ngày hội hoa hồng Langbiang.<br/>• <strong>17–19/12 &amp; 17–31/12:</strong> Triển lãm hoa tươi nghệ thuật QT &amp; Lan Hồ Điệp tại <strong>Trường Cao đẳng Đà Lạt</strong>.<br/>• <strong>25–27/12/2026:</strong> Nhạc Jazz trên mặt hồ Xuân Hương (Tổ 2) &amp; Lễ hội Khinh khí cầu (dự kiến đồi Cù).";
+      }
       if (q.includes("11 chuong trinh") || q.includes("lich") || q.includes("chuong trinh")) {
-        return "📋 Festival Hoa Đà Lạt XI có <strong>11 chương trình chính</strong> từ 19/12/2026 đến 03/01/2027 (Khai mạc 20/12, Hội thảo quốc tế 21/12, Lễ hội Thổ cẩm 22–23/12, Phố Trà-Cà phê-Rượu vang 24/12–03/01, Nhạc Jazz 25–27/12, Giao lưu UNESCO 28–29/12, Thời trang tơ lụa 29/12, Carnival &amp; Bế mạc 31/12). Thầy/cô bấm nút <strong>📋 11 Chương Trình</strong> ngay phía trên để xem đầy đủ từng thẻ nhé!";
+        return "📋 Theo <strong>Lịch chi tiết Sở VHTTDL Lâm Đồng</strong>: Tour sắc hoa từ 10/12, <strong>Carnival (Tổ 1) 12/12</strong>, Triển lãm hoa &amp; Lan Hồ Điệp (Trường CĐ Đà Lạt 17–31/12), Không gian hoa &amp; Vườn hoa Đà Lạt (18/12–03/01), <strong>Khai mạc 20/12</strong>, <strong>Lễ hội Thổ cẩm (Tổ 3) 22–23/12 tại CV Yersin</strong>, <strong>Phố Trà-Cà phê-Rau Hoa (Tổ 4) 24/12–03/01</strong>, <strong>Nhạc Jazz (Tổ 2) &amp; Khinh khí cầu 25–27/12</strong>, Chung kết Tiếng hát TH 29/12 và <strong>Bế mạc 31/12</strong>. Thầy/cô bấm nút <strong>📋 11 Chương Trình</strong> phía trên để xem từng thẻ nhé!";
       }
       return "🌸 Cảm ơn câu hỏi của thầy/cô! Em là Trợ lý AI tiết hội giảng 11A4. Thầy/cô có thể hỏi về: <strong>lịch Khai mạc 20/12</strong>, <strong>chủ đề &amp; chỉ tiêu 2026</strong>, <strong>nhiệm vụ của Tổ 1–4</strong>, <strong>4 trò chơi phép biến hình</strong>, hoặc <strong>cách tính KPI &amp; quỹ điểm 95%</strong> ạ!";
     }
